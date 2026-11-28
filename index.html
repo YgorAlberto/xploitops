@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Xploit Ops - Consultoria em Cibersegurança, Segurança Ofensiva e Testes de Intrusão para Mercado Financeiro, Bancos Digitais, Fintechs e Mercado Imobiliário.">
+    <meta name="keywords" content="cibersegurança, consultoria em segurança, teste de intrusao, pentest, red team, fintech, mercado financeiro, bancos digitais, seguranca da informacao, BACEN, LGPD">
+    <title>XPLOIT OPS | Consultoria em Cibersegurança e Segurança Ofensiva</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="alternate" hreflang="en" href="index-en.html">
+    <link rel="alternate" hreflang="pt" href="index.html">
+</head>
+<body>
+    <!-- Iluminação e Grid de Fundo -->
+    <div class="bg-ambient">
+        <div class="ambient-glow-1"></div>
+        <div class="ambient-glow-2"></div>
+    </div>
+    <div class="bg-pattern"></div>
+    
+    <!-- Navegação Superior -->
+    <header>
+        <nav class="nav" id="main-nav">
+            <div class="container nav-container">
+                <a href="#hero" class="logo" aria-label="Xploit Ops Home">
+                    <div class="logo-symbol">
+                        <span class="symbol-char">&gt;</span>
+                        <span class="symbol-x">X</span>
+                        <span class="symbol-char">&lt;</span>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-primary">XPLOIT</span>
+                        <span class="logo-secondary">OPS</span>
+                    </div>
+                </a>
+
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#services">Serviços</a></li>
+                    <li><a href="#sectors">Mercados de Atuação</a></li>
+                    <li><a href="#methodology">Metodologia</a></li>
+                    <li><a href="#about">Sobre Nós</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <a href="index-en.html" class="lang-switch" title="Mudar para Inglês">
+                        <i class="fas fa-globe"></i> EN
+                    </a>
+                    <a href="#contact" class="btn btn-primary btn-sm d-none-mobile">Fale com Especialista</a>
+                    <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menu de navegação">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <div class="badge">
+                            <span class="badge-dot"></span>
+                            <span>Segurança Ofensiva &amp; Consultoria Estratégica</span>
+                        </div>
+                        <h1 class="hero-title">
+                            Blindagem Digital &amp; <br>
+                            <span class="gradient-text">Consultoria em Cibersegurança</span><br>
+                            <span class="accent-cyan">de Alta Precisão</span>
+                        </h1>
+                        <p class="hero-description">
+                            Protegemos ativos críticos, arquiteturas em nuvem e ecossistemas corporativos 
+                            antes que vulnerabilidades se transformem em incidentes. Simulações reais de adversário,
+                            testes de intrusão e inteligência cibernética adaptada a setores de alto impacto econômico.
+                        </p>
+                        <div class="hero-cta-group">
+                            <a href="#contact" class="btn btn-primary">
+                                <span>Solicitar Avaliação</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="#sectors" class="btn btn-secondary">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Conheça os Setores</span>
+                            </a>
+                        </div>
+                        <div class="hero-trust-bar">
+                            <div class="trust-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Conformidade BACEN &amp; LGPD</span>
+                            </div>
+                            <div class="trust-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Metodologia MITRE ATT&amp;CK</span>
+                            </div>
+                            <div class="trust-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Acordos Rígidos de Sigilo (NDA)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero-visual-col">
+                        <div class="terminal-window">
+                            <div class="terminal-header">
+                                <div class="terminal-dots">
+                                    <span class="dot-red"></span>
+                                    <span class="dot-yellow"></span>
+                                    <span class="dot-green"></span>
+                                </div>
+                                <div class="terminal-title">xploitops@core-audit: ~</div>
+                                <div class="terminal-badge"><i class="fas fa-lock text-emerald"></i></div>
+                            </div>
+                            <div class="terminal-body">
+                                <div class="line">
+                                    <span class="prompt">&gt;</span>
+                                    <span class="cmd">init_security_audit --scope=enterprise</span>
+                                </div>
+                                <div class="line comment">
+                                    <span># Mapeando superfície de ataque &amp; perímetro crítico...</span>
+                                </div>
+                                <div class="line">
+                                    <span class="prompt">&gt;</span>
+                                    <span class="cmd">target_sector --active</span>
+                                    <span class="target">["Mercado Financeiro", "Bancos Digitais", "Fintechs", "Imobiliário"]</span>
+                                </div>
+                                <div class="line">
+                                    <span class="prompt">&gt;</span>
+                                    <span class="cmd">run_simulation --mode=adversary-emulation</span>
+                                </div>
+                                <div class="line status-ok">
+                                    <span>[✓] Teste de Intrusão &amp; Red Team: Vetores identificados</span>
+                                </div>
+                                <div class="line">
+                                    <span class="prompt">&gt;</span>
+                                    <span class="cmd">apply_remediation_roadmap()</span>
+                                </div>
+                                <div class="line status-ok">
+                                    <span>[★] Consultoria Estratégica: Postura de Segurança Elevada</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Setores de Atuação (Passando Credibilidade de Mercado) -->
+        <section class="sectors-section" id="sectors">
+            <div class="container">
+                <div class="section-head center">
+                    <span class="section-tag"><i class="fas fa-building-shield"></i> Mercados de Atuação</span>
+                    <h2 class="section-title">Experiência em Setores de Alta Criticidade</h2>
+                    <p class="section-subtitle">
+                        Compreendemos as particularidades regulatórias, operacionais e de risco de ecossistemas 
+                        que exigem tolerância zero a fraudes financeiras, falhas e vazamentos de dados.
+                    </p>
+                </div>
+
+                <div class="sectors-grid">
+                    <!-- Mercado Financeiro -->
+                    <div class="sector-card">
+                        <div class="sector-icon">
+                            <i class="fas fa-landmark"></i>
+                        </div>
+                        <h3 class="sector-title">Mercado Financeiro</h3>
+                        <p class="sector-desc">
+                            Auditorias aprofundadas para corretoras, fundos de investimento, asset managers e infraestruturas de tesouraria com requisitos rígidos de conformidade e integridade contábil.
+                        </p>
+                        <div class="sector-tags">
+                            <span class="sector-tag-item">Resolução BACEN 4.893</span>
+                            <span class="sector-tag-item">Gestão de Risco</span>
+                            <span class="sector-tag-item">Auditoria de Transações</span>
+                        </div>
+                    </div>
+
+                    <!-- Bancos Digitais -->
+                    <div class="sector-card">
+                        <div class="sector-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3 class="sector-title">Bancos Digitais</h3>
+                        <p class="sector-desc">
+                            Validação contínua de segurança em internet banking, aplicativos mobile (iOS/Android), microsserviços em nuvem e mecanismos de autenticação biométrica e MFA.
+                        </p>
+                        <div class="sector-tags">
+                            <span class="sector-tag-item">Pix &amp; SPI Security</span>
+                            <span class="sector-tag-item">Proteção contra Bypass</span>
+                            <span class="sector-tag-item">Mobile Hardening</span>
+                        </div>
+                    </div>
+
+                    <!-- Fintechs -->
+                    <div class="sector-card">
+                        <div class="sector-icon">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                        <h3 class="sector-title">Fintechs &amp; Meios de Pagamento</h3>
+                        <p class="sector-desc">
+                            Segurança em arquiteturas Open Finance, gateways de pagamento, APIs transacionais e ambientes de liquidação com foco em integridade de código e prevenção de fraudes.
+                        </p>
+                        <div class="sector-tags">
+                            <span class="sector-tag-item">Open Finance</span>
+                            <span class="sector-tag-item">PCI-DSS Readiness</span>
+                            <span class="sector-tag-item">API Security OWASP</span>
+                        </div>
+                    </div>
+
+                    <!-- Mercado Imobiliário -->
+                    <div class="sector-card">
+                        <div class="sector-icon">
+                            <i class="fas fa-city"></i>
+                        </div>
+                        <h3 class="sector-title">Mercado Imobiliário</h3>
+                        <p class="sector-desc">
+                            Proteção de plataformas de proptechs, incorporadoras e administradoras de imóveis, blindando esteiras de contratação digital, contratos com assinatura eletrônica e dados bancários de clientes.
+                        </p>
+                        <div class="sector-tags">
+                            <span class="sector-tag-item">LGPD &amp; Privacidade</span>
+                            <span class="sector-tag-item">Proptechs</span>
+                            <span class="sector-tag-item">Fraudes em Contratos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Serviços (Com Consultoria e Teste de Intrusão) -->
+        <section class="services" id="services">
+            <div class="container">
+                <div class="section-head center">
+                    <span class="section-tag"><i class="fas fa-cube"></i> Nossas Soluções</span>
+                    <h2 class="section-title">Serviços Especializados em Segurança Cibernética</h2>
+                    <p class="section-subtitle">
+                        Aliamos rigor técnico ofensivo à visão estratégica corporativa para entregar diagnósticos 
+                        claros, acionáveis e alinhados às prioridades do negócio.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Consultoria em Cibersegurança -->
+                    <div class="service-card highlight">
+                        <span class="service-badge">Estratégico</span>
+                        <div class="service-header">
+                            <div class="service-icon-box">
+                                <i class="fas fa-shield-halved"></i>
+                            </div>
+                            <h3 class="service-name">Consultoria em Cibersegurança</h3>
+                        </div>
+                        <p class="service-desc">
+                            Estruturação, diagnóstico e amadurecimento da postura de segurança corporativa. Apoiamos executivos e times técnicos a implementar governança robusta, conformidade regulatória e resiliência contra ataques modernos.
+                        </p>
+                        <ul class="service-feature-list">
+                            <li><i class="fas fa-check"></i> Análise de Gap e Maturidade (NIST CSF &amp; CIS Controls)</li>
+                            <li><i class="fas fa-check"></i> Alinhamento a Normas Regulatórias (BACEN 4.893, LGPD, PCI)</li>
+                            <li><i class="fas fa-check"></i> Arquitetura de Segurança em Nuvem &amp; Zero Trust</li>
+                            <li><i class="fas fa-check"></i> Gestão de Vulnerabilidades &amp; Fortalecimento de Controles</li>
+                        </ul>
+                    </div>
+
+                    <!-- Testes de Intrusão -->
+                    <div class="service-card">
+                        <div class="service-header">
+                            <div class="service-icon-box">
+                                <i class="fas fa-bug-slash"></i>
+                            </div>
+                            <h3 class="service-name">Testes de Intrusão (Pentest)</h3>
+                        </div>
+                        <p class="service-desc">
+                            Avaliação técnica minuciosa realizada por especialistas ofensivos para identificar, explorar e remediar vulnerabilidades em sistemas antes que agentes mal-intencionados o façam.
+                        </p>
+                        <ul class="service-feature-list">
+                            <li><i class="fas fa-check"></i> Aplicações Web, APIs REST/GraphQL e Portais</li>
+                            <li><i class="fas fa-check"></i> Aplicativos Móveis (iOS e Android com bypass de controles)</li>
+                            <li><i class="fas fa-check"></i> Infraestrutura Externa, Redes Internas e Active Directory</li>
+                            <li><i class="fas fa-check"></i> Relatórios Técnicos e Executivos com Provas de Conceito</li>
+                        </ul>
+                    </div>
+
+                    <!-- Red Team Exercises -->
+                    <div class="service-card">
+                        <div class="service-header">
+                            <div class="service-icon-box">
+                                <i class="fas fa-chess-knight"></i>
+                            </div>
+                            <h3 class="service-name">Red Team &amp; Emulação de Adversários</h3>
+                        </div>
+                        <p class="service-desc">
+                            Exercícios práticos de ataque em escala completa simulando ameaças persistentes avançadas (APTs). Testamos a eficácia real dos seus controles defensivos (Blue Team, SOC e EDR).
+                        </p>
+                        <ul class="service-feature-list">
+                            <li><i class="fas fa-check"></i> Simulações baseadas no framework MITRE ATT&amp;CK</li>
+                            <li><i class="fas fa-check"></i> Engenharia Social Controlada (Spear Phishing direcionado)</li>
+                            <li><i class="fas fa-check"></i> Movimentação Lateral e Escalação de Privilégios</li>
+                            <li><i class="fas fa-check"></i> Purple Teaming para calibração de detecção e alertas</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Metodologia de Trabalho -->
+        <section class="methodology-section" id="methodology">
+            <div class="container">
+                <div class="section-head center">
+                    <span class="section-tag"><i class="fas fa-diagram-project"></i> Rigor Metodológico</span>
+                    <h2 class="section-title">Como Entregamos Valor Contínuo</h2>
+                    <p class="section-subtitle">
+                        Nossas entregas seguem padrões internacionais com total transparência, discrição e segurança jurídica para a sua operação.
+                    </p>
+                </div>
+
+                <div class="methodology-grid">
+                    <div class="method-card">
+                        <div class="method-step">01. ALINHAMENTO &amp; NDA</div>
+                        <h4 class="method-title">Definição de Escopo</h4>
+                        <p class="method-text">Formalização de regras de engajamento (RoE), acordos estritos de sigilo e alinhamento de janelas operacionais seguras.</p>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-step">02. AVALIAÇÃO TÉCNICA</div>
+                        <h4 class="method-title">Execução Especializada</h4>
+                        <p class="method-text">Varredura profunda, exploração orientada a riscos e análise de impacto real nos processos de negócio da organização.</p>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-step">03. RELATÓRIOS ACIONÁVEIS</div>
+                        <h4 class="method-title">Diagnóstico &amp; Estratégia</h4>
+                        <p class="method-text">Entrega de relatórios executivos para diretoria/C-Level e relatórios técnicos com passos detalhados de correção para desenvolvedores.</p>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-step">04. VALIDAÇÃO PÓS-CORREÇÃO</div>
+                        <h4 class="method-title">Reteste &amp; Homologação</h4>
+                        <p class="method-text">Validação presencial ou remota das mitigações aplicadas para garantir que nenhuma brecha permaneça aberta.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre Nós (Clean, sem métricas arbitrárias) -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about-container-clean">
+                    <div class="about-info">
+                        <span class="section-tag"><i class="fas fa-fingerprint"></i> Sobre a Xploit Ops</span>
+                        <h2 class="section-title">Segurança Ofensiva com Propósito Corporativo</h2>
+                        <div class="about-quote">
+                            "A segurança não é um obstáculo para o crescimento, mas o alicerce que permite empresas inovarem sem colocar seu valor e credibilidade em risco."
+                        </div>
+                        <p class="about-p">
+                            A <strong>Xploit Ops</strong> é uma consultoria especializada em cibersegurança e segurança ofensiva. Nossos especialistas combinam anos de experiência em pesquisa de vulnerabilidades e testes em ambientes críticos com profundo conhecimento de governança, regulação e negócios.
+                        </p>
+                        <p class="about-p">
+                            Atuamos lado a lado com times executivos, CISOs e líderes de tecnologia em setores estratégicos — incluindo mercado financeiro, bancos digitais, fintechs e mercado imobiliário — entregando clareza de riscos, diagnósticos precisos e defesas resilientes.
+                        </p>
+                    </div>
+
+                    <div class="about-highlights-grid">
+                        <div class="highlight-box">
+                            <div class="highlight-icon"><i class="fas fa-user-shield"></i></div>
+                            <h4>Especialistas Sênior</h4>
+                            <p>Engenharia reversa e testes conduzidos exclusivamente por especialistas de alta senioridade.</p>
+                        </div>
+                        <div class="highlight-box">
+                            <div class="highlight-icon"><i class="fas fa-file-shield"></i></div>
+                            <h4>Segurança Jurídica</h4>
+                            <p>Termos de engajamento claros, respeito a acordos de não divulgação (NDA) e integridade operacional.</p>
+                        </div>
+                        <div class="highlight-box">
+                            <div class="highlight-icon"><i class="fas fa-sliders"></i></div>
+                            <h4>Abordagem Customizada</h4>
+                            <p>Projetos desenhados especificamente para a arquitetura tecnológica e os objetivos de negócio de cada cliente.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato Direto e Seguro -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="contact-box-centered">
+                    <span class="section-tag"><i class="fas fa-envelope-open-text"></i> Contato Direto &amp; Confidencial</span>
+                    <h2 class="section-title">Inicie uma Conversa com Nossos Especialistas</h2>
+                    <p class="section-subtitle">
+                        Para garantir confidencialidade absoluta e resposta ágil, concentramos o canal direto através do nosso e-mail corporativo institucional.
+                    </p>
+
+                    <div class="contact-direct-card">
+                        <div class="direct-email-block">
+                            <span class="direct-label">Canal Corporativo Oficial</span>
+                            <a href="mailto:xploitops@xploitops.com?subject=Solicita%C3%A7%C3%A3o%20de%20Contato%20-%20Xploit%20Ops" class="direct-email-link">
+                                <i class="fas fa-envelope"></i>
+                                <span>xploitops@xploitops.com</span>
+                            </a>
+                            <p class="direct-hint">Clique para abrir diretamente seu cliente de e-mail</p>
+                        </div>
+
+                        <div class="direct-features-row">
+                            <div class="direct-feat">
+                                <i class="fas fa-shield-halved"></i>
+                                <span>Acordo de Sigilo (NDA) prévio garantido</span>
+                            </div>
+                            <div class="direct-feat">
+                                <i class="fas fa-user-tie"></i>
+                                <span>Atendimento direto por consultores seniores</span>
+                            </div>
+                            <div class="direct-feat">
+                                <i class="fas fa-bolt"></i>
+                                <span>Retorno confidencial em até 24 horas úteis</span>
+                            </div>
+                        </div>
+
+                        <div class="direct-actions">
+                            <a href="mailto:xploitops@xploitops.com?subject=Solicita%C3%A7%C3%A3o%20de%20Contato%20-%20Xploit%20Ops" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i>
+                                <span>Enviar E-mail Corporativo</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé com Ano Automático -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="logo">
+                    <div class="logo-symbol">
+                        <span class="symbol-char">&gt;</span>
+                        <span class="symbol-x">X</span>
+                        <span class="symbol-char">&lt;</span>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-primary">XPLOIT</span>
+                        <span class="logo-secondary">OPS</span>
+                    </div>
+                </div>
+
+                <ul class="footer-nav">
+                    <li><a href="#services">Serviços</a></li>
+                    <li><a href="#sectors">Mercados</a></li>
+                    <li><a href="#methodology">Metodologia</a></li>
+                    <li><a href="#about">Sobre</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2026</span> Xploit Ops. Consultoria e Operações Especializadas de Cibersegurança.</p>
+                <p class="privacy-note"><i class="fas fa-lock"></i> Operações sob estrita conformidade ética, jurídica e regulatória.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Xploit Ops - Cybersecurity Consulting, Offensive Security, and Penetration Testing for Financial Markets, Digital Banks, Fintechs, and Real Estate.">
+    <meta name="keywords" content="cybersecurity consulting, penetration testing, red team, fintech security, financial market security, digital banking security, cloud security">
+    <title>XPLOIT OPS | Cybersecurity Consulting &amp; Offensive Security</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="alternate" hreflang="en" href="index-en.html">
+    <link rel="alternate" hreflang="pt" href="index.html">
+</head>
+<body>
+    <!-- Ambient Glow and Grid Background -->
+    <div class="bg-ambient">
+        <div class="ambient-glow-1"></div>
+        <div class="ambient-glow-2"></div>
+    </div>
+    <div class="bg-pattern"></div>
+    
+    <!-- Navigation -->
+    <header>
+        <nav class="nav" id="main-nav">
+            <div class="container nav-container">
+                <a href="#hero" class="logo" aria-label="Xploit Ops Home">
+                    <div class="logo-symbol">
+                        <span class="symbol-char">&gt;</span>
+                        <span class="symbol-x">X</span>
+                        <span class="symbol-char">&lt;</span>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-primary">XPLOIT</span>
+                        <span class="logo-secondary">OPS</span>
+                    </div>
+                </a>
+
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#sectors">Target Industries</a></li>
+                    <li><a href="#methodology">Methodology</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <a href="index.html" class="lang-switch" title="Mudar para Português">
+                        <i class="fas fa-globe"></i> PT
+                    </a>
+                    <a href="#contact" class="btn btn-primary btn-sm d-none-mobile">Talk to an Expert</a>
+                    <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <div class="badge">
+                            <span class="badge-dot"></span>
+                            <span>Offensive Security &amp; Strategic Advisory</span>
+                        </div>
+                        <h1 class="hero-title">
+                            Digital Shielding &amp; <br>
+                            <span class="gradient-text">Cybersecurity Consulting</span><br>
+                            <span class="accent-cyan">with High Precision</span>
+                        </h1>
+                        <p class="hero-description">
+                            We protect critical assets, cloud architectures, and enterprise ecosystems before 
+                            vulnerabilities turn into catastrophic incidents. Real-world adversary simulations, 
+                            penetration testing, and tailored cyber intelligence for high-impact market sectors.
+                        </p>
+                        <div class="hero-cta-group">
+                            <a href="#contact" class="btn btn-primary">
+                                <span>Request Assessment</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="#sectors" class="btn btn-secondary">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Explore Industries</span>
+                            </a>
+                        </div>
+                        <div class="hero-trust-bar">
+                            <div class="trust-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Regulatory &amp; Compliance Ready</span>
+                            </div>
+                            <div class="trust-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>MITRE ATT&amp;CK Framework</span>
+                            </div>
+                            <div class="trust-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Strict Mutual NDA</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero-visual-col">
+                        <div class="terminal-window">
+                            <div class="terminal-header">
+                                <div class="terminal-dots">
+                                    <span class="dot-red"></span>
+                                    <span class="dot-yellow"></span>
+                                    <span class="dot-green"></span>
+                                </div>
+                                <div class="terminal-title">xploitops@core-audit: ~</div>
+                                <div class="terminal-badge"><i class="fas fa-lock text-emerald"></i></div>
+                            </div>
+                            <div class="terminal-body">
+                                <div class="line">
+                                    <span class="prompt">&gt;</span>
+                                    <span class="cmd">init_security_audit --scope=enterprise</span>
+                                </div>
+                                <div class="line comment">
+                                    <span># Mapping attack surface &amp; critical perimeter...</span>
+                                </div>
+                                <div class="line">
+                                    <span class="prompt">&gt;</span>
+                                    <span class="cmd">target_sector --active</span>
+                                    <span class="target">["Financial Markets", "Digital Banks", "Fintechs", "Real Estate"]</span>
+                                </div>
+                                <div class="line">
+                                    <span class="prompt">&gt;</span>
+                                    <span class="cmd">run_simulation --mode=adversary-emulation</span>
+                                </div>
+                                <div class="line status-ok">
+                                    <span>[✓] Penetration Testing &amp; Red Team: Attack vectors mapped</span>
+                                </div>
+                                <div class="line">
+                                    <span class="prompt">&gt;</span>
+                                    <span class="cmd">apply_remediation_roadmap()</span>
+                                </div>
+                                <div class="line status-ok">
+                                    <span>[★] Strategic Consulting: Enterprise Posture Hardened</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Target Sectors (Credibility) -->
+        <section class="sectors-section" id="sectors">
+            <div class="container">
+                <div class="section-head center">
+                    <span class="section-tag"><i class="fas fa-building-shield"></i> Target Sectors</span>
+                    <h2 class="section-title">Proven Track Record in High-Stakes Industries</h2>
+                    <p class="section-subtitle">
+                        We understand the regulatory requirements, operational models, and threat landscapes of 
+                        organizations that cannot tolerate downtime, financial fraud, or confidential data leakage.
+                    </p>
+                </div>
+
+                <div class="sectors-grid">
+                    <!-- Financial Markets -->
+                    <div class="sector-card">
+                        <div class="sector-icon">
+                            <i class="fas fa-landmark"></i>
+                        </div>
+                        <h3 class="sector-title">Financial Markets</h3>
+                        <p class="sector-desc">
+                            In-depth security evaluations for brokerage houses, investment funds, asset managers, and treasury infrastructures with zero-tolerance for fraud and regulatory exposure.
+                        </p>
+                        <div class="sector-tags">
+                            <span class="sector-tag-item">BACEN / Central Bank</span>
+                            <span class="sector-tag-item">Risk Governance</span>
+                            <span class="sector-tag-item">Transactional Audits</span>
+                        </div>
+                    </div>
+
+                    <!-- Digital Banks -->
+                    <div class="sector-card">
+                        <div class="sector-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3 class="sector-title">Digital Banks (Neobanks)</h3>
+                        <p class="sector-desc">
+                            Continuous security validation across internet banking, mobile apps (iOS &amp; Android), cloud microservices, biometric authentication, and multi-factor mechanisms.
+                        </p>
+                        <div class="sector-tags">
+                            <span class="sector-tag-item">Instant Payments / Pix</span>
+                            <span class="sector-tag-item">Auth Bypass Defense</span>
+                            <span class="sector-tag-item">Mobile App Hardening</span>
+                        </div>
+                    </div>
+
+                    <!-- Fintechs -->
+                    <div class="sector-card">
+                        <div class="sector-icon">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                        <h3 class="sector-title">Fintechs &amp; Payments</h3>
+                        <p class="sector-desc">
+                            Security engineering for Open Finance architectures, payment gateways, transactional APIs, and clearing systems, ensuring business logic protection and compliance readiness.
+                        </p>
+                        <div class="sector-tags">
+                            <span class="sector-tag-item">Open Finance</span>
+                            <span class="sector-tag-item">PCI-DSS Readiness</span>
+                            <span class="sector-tag-item">OWASP API Security</span>
+                        </div>
+                    </div>
+
+                    <!-- Real Estate -->
+                    <div class="sector-card">
+                        <div class="sector-icon">
+                            <i class="fas fa-city"></i>
+                        </div>
+                        <h3 class="sector-title">Real Estate &amp; Proptechs</h3>
+                        <p class="sector-desc">
+                            Securing real estate platforms, builders, and developers by safeguarding digital onboarding funnels, e-signature integrity, and sensitive client financial records.
+                        </p>
+                        <div class="sector-tags">
+                            <span class="sector-tag-item">Privacy &amp; Data Rights</span>
+                            <span class="sector-tag-item">Proptech Ecosystems</span>
+                            <span class="sector-tag-item">Contract Anti-Fraud</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="services">
+            <div class="container">
+                <div class="section-head center">
+                    <span class="section-tag"><i class="fas fa-cube"></i> Our Capabilities</span>
+                    <h2 class="section-title">Specialized Cybersecurity Services</h2>
+                    <p class="section-subtitle">
+                        We blend elite offensive capabilities with strategic corporate vision to provide clear, 
+                        actionable assessments aligned with your core business drivers.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Cybersecurity Consulting -->
+                    <div class="service-card highlight">
+                        <span class="service-badge">Strategic</span>
+                        <div class="service-header">
+                            <div class="service-icon-box">
+                                <i class="fas fa-shield-halved"></i>
+                            </div>
+                            <h3 class="service-name">Cybersecurity Consulting</h3>
+                        </div>
+                        <p class="service-desc">
+                            Structuring, diagnosing, and maturing enterprise security posture. We empower executive leaders and engineering teams to establish resilient governance, regulatory compliance, and defense against modern threat actors.
+                        </p>
+                        <ul class="service-feature-list">
+                            <li><i class="fas fa-check"></i> Gap &amp; Maturity Analysis (NIST CSF &amp; CIS Controls)</li>
+                            <li><i class="fas fa-check"></i> Regulatory Alignment (BACEN, LGPD/GDPR, PCI-DSS)</li>
+                            <li><i class="fas fa-check"></i> Cloud Security Architecture &amp; Zero Trust Strategy</li>
+                            <li><i class="fas fa-check"></i> Vulnerability Management &amp; Security Hardening</li>
+                        </ul>
+                    </div>
+
+                    <!-- Penetration Testing (Intrusion Testing) -->
+                    <div class="service-card">
+                        <div class="service-header">
+                            <div class="service-icon-box">
+                                <i class="fas fa-bug-slash"></i>
+                            </div>
+                            <h3 class="service-name">Penetration Testing (Pentest)</h3>
+                        </div>
+                        <p class="service-desc">
+                            Thorough technical examination conducted by offensive practitioners to discover, exploit, and remediate systemic vulnerabilities before malicious adversaries do.
+                        </p>
+                        <ul class="service-feature-list">
+                            <li><i class="fas fa-check"></i> Web Applications, REST/GraphQL APIs &amp; Portals</li>
+                            <li><i class="fas fa-check"></i> Mobile Apps (iOS &amp; Android security bypass testing)</li>
+                            <li><i class="fas fa-check"></i> External Perimeters, Internal Networks &amp; Active Directory</li>
+                            <li><i class="fas fa-check"></i> Executive &amp; Technical Reports with Step-by-Step PoCs</li>
+                        </ul>
+                    </div>
+
+                    <!-- Red Team Exercises -->
+                    <div class="service-card">
+                        <div class="service-header">
+                            <div class="service-icon-box">
+                                <i class="fas fa-chess-knight"></i>
+                            </div>
+                            <h3 class="service-name">Red Team &amp; Adversary Emulation</h3>
+                        </div>
+                        <p class="service-desc">
+                            Full-scale real-world cyberattack simulations mimicking Advanced Persistent Threats (APTs). We stress-test your defensive posture across people, processes, and detection tech (Blue Team, SOC &amp; EDR).
+                        </p>
+                        <ul class="service-feature-list">
+                            <li><i class="fas fa-check"></i> MITRE ATT&amp;CK Threat Simulation Scenarios</li>
+                            <li><i class="fas fa-check"></i> Targeted Social Engineering &amp; Spear Phishing</li>
+                            <li><i class="fas fa-check"></i> Lateral Movement &amp; Domain Privilege Escalation</li>
+                            <li><i class="fas fa-check"></i> Purple Teaming for Blue Team Alert Calibration</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Methodology -->
+        <section class="methodology-section" id="methodology">
+            <div class="container">
+                <div class="section-head center">
+                    <span class="section-tag"><i class="fas fa-diagram-project"></i> Rigorous Methodology</span>
+                    <h2 class="section-title">How We Deliver Continuous Value</h2>
+                    <p class="section-subtitle">
+                        Our engagements follow strict international standards, ensuring transparency, operational safety, and full legal compliance.
+                    </p>
+                </div>
+
+                <div class="methodology-grid">
+                    <div class="method-card">
+                        <div class="method-step">01. ALIGNMENT &amp; NDA</div>
+                        <h4 class="method-title">Scope Definition</h4>
+                        <p class="method-text">Formalization of Rules of Engagement (RoE), mutual non-disclosure agreements, and safe operational testing windows.</p>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-step">02. TECHNICAL AUDIT</div>
+                        <h4 class="method-title">Specialized Execution</h4>
+                        <p class="method-text">In-depth reconnaissance, risk-oriented exploitation, and impact assessment mapped directly to critical business processes.</p>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-step">03. ACTIONABLE REPORTS</div>
+                        <h4 class="method-title">Diagnosis &amp; Strategy</h4>
+                        <p class="method-text">Executive summaries tailored for Board/C-Level leaders alongside step-by-step technical remediation playbooks for developers.</p>
+                    </div>
+
+                    <div class="method-card">
+                        <div class="method-step">04. POST-FIX VALIDATION</div>
+                        <h4 class="method-title">Retest &amp; Certification</h4>
+                        <p class="method-text">Validation of all applied mitigations to ensure vulnerabilities are completely neutralized.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us (Clean & Qualitative) -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about-container-clean">
+                    <div class="about-info">
+                        <span class="section-tag"><i class="fas fa-fingerprint"></i> About Xploit Ops</span>
+                        <h2 class="section-title">Offensive Security with Corporate Purpose</h2>
+                        <div class="about-quote">
+                            "Security is not a roadblock to growth; it is the foundation that allows forward-thinking enterprises to innovate with confidence."
+                        </div>
+                        <p class="about-p">
+                            <strong>Xploit Ops</strong> is a specialized cybersecurity and offensive operations advisory firm. Our team combines deep technical vulnerability research with an enterprise-grade understanding of governance, compliance, and business continuity.
+                        </p>
+                        <p class="about-p">
+                            We partner with executive leaders, CISOs, and engineering heads across critical industries—including financial markets, digital banks, fintechs, and real estate—to build unyielding defenses.
+                        </p>
+                    </div>
+
+                    <div class="about-highlights-grid">
+                        <div class="highlight-box">
+                            <div class="highlight-icon"><i class="fas fa-user-shield"></i></div>
+                            <h4>Senior Practitioners</h4>
+                            <p>All assessments and offensive engagements are led directly by seasoned security specialists.</p>
+                        </div>
+                        <div class="highlight-box">
+                            <div class="highlight-icon"><i class="fas fa-file-shield"></i></div>
+                            <h4>Legal &amp; Operational Safety</h4>
+                            <p>Uncompromising compliance with non-disclosure agreements, clear rules of engagement, and zero disruption.</p>
+                        </div>
+                        <div class="highlight-box">
+                            <div class="highlight-icon"><i class="fas fa-sliders"></i></div>
+                            <h4>Custom-Tailored Engagements</h4>
+                            <p>Every scope is uniquely crafted to match each organization's specific threat model and architecture.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Direct & Confidential Contact -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="contact-box-centered">
+                    <span class="section-tag"><i class="fas fa-envelope-open-text"></i> Direct &amp; Confidential Contact</span>
+                    <h2 class="section-title">Initiate a Discussion with Our Specialists</h2>
+                    <p class="section-subtitle">
+                        To maintain absolute confidentiality and rapid turnaround, we provide direct advisory engagement through our corporate institutional channel.
+                    </p>
+
+                    <div class="contact-direct-card">
+                        <div class="direct-email-block">
+                            <span class="direct-label">Official Corporate Channel</span>
+                            <a href="mailto:ops@xploitops.com?subject=Inquiry%20-%20Xploit%20Ops" class="direct-email-link">
+                                <i class="fas fa-envelope"></i>
+                                <span>ops@xploitops.com</span>
+                            </a>
+                            <p class="direct-hint">Click to launch your default email client directly</p>
+                        </div>
+
+                        <div class="direct-features-row">
+                            <div class="direct-feat">
+                                <i class="fas fa-shield-halved"></i>
+                                <span>Mutual Non-Disclosure Agreement (NDA) guarantee</span>
+                            </div>
+                            <div class="direct-feat">
+                                <i class="fas fa-user-tie"></i>
+                                <span>Direct interaction with senior advisory practitioners</span>
+                            </div>
+                            <div class="direct-feat">
+                                <i class="fas fa-bolt"></i>
+                                <span>Confidential response within 24 business hours</span>
+                            </div>
+                        </div>
+
+                        <div class="direct-actions">
+                            <a href="mailto:ops@xploitops.com?subject=Inquiry%20-%20Xploit%20Ops" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i>
+                                <span>Send Corporate Email</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer with Automatic Year -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="logo">
+                    <div class="logo-symbol">
+                        <span class="symbol-char">&gt;</span>
+                        <span class="symbol-x">X</span>
+                        <span class="symbol-char">&lt;</span>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-primary">XPLOIT</span>
+                        <span class="logo-secondary">OPS</span>
+                    </div>
+                </div>
+
+                <ul class="footer-nav">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#sectors">Sectors</a></li>
+                    <li><a href="#methodology">Methodology</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2026</span> Xploit Ops. Cybersecurity Consulting &amp; Specialized Operations.</p>
+                <p class="privacy-note"><i class="fas fa-lock"></i> Operations conducted under rigorous ethical, legal, and regulatory compliance.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
